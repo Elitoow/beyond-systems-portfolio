@@ -1,0 +1,90 @@
+[
+  {
+    "id": "beyond-horizon",
+    "name": "Beyond Horizon",
+    "kind": "Automotive simulation · Unity 6",
+    "status": "IN DEVELOPMENT",
+    "problem": "A small independent team needs to turn vehicle-simulation engineering and Brazilian-inspired world ideas into a playable driving experience while preserving the distinction between test scenes, world labs and integrated gameplay.",
+    "solution": "Beyond Horizon uses CarGame as its Unity project and Santa Aurora as its fictional world. The documented playable engineering slice includes custom vehicle simulation and HighwayPilot, a generated 6.2 km test route with a RoadGraph. Macro terrain and city work remain at mixed foundation, partial and lab stages.",
+    "contribution": "Elito Pavi owns product direction and engineering decisions, defined the staged validation and preservation constraints, and leads AI-assisted development/review. Project records describe custom vehicle and tool systems; exact authorship should be confirmed per system before public attribution.",
+    "technologies": "Unity 6, URP, C#, Input System, Rigidbody vehicle simulation, splines/RoadGraph, ScriptableObjects, editor validators. Specific systems have different maturity.",
+    "results": "Historical HighwayPilot report: generated 6.2 km route; geometry sampled with 130k rays; 9 autopilot runs across three documented vehicle archetypes finished with no wheel-off-ground frames or flips. Editor sample reported 124 fps all-on, 99 fps 1% low, in a specific test setup. These figures are historical, hardware-specific and not a current Player benchmark.",
+    "evidence": "ROAD_STATUS.md and EP-10 technical case study; not rerun for EP-11.1.",
+    "limitations": "No finished 40 km² open world is verified. HighwayPilot is a test road, not Santa Aurora integration. Current build stability, owner driving feel, traffic and public media rights remain open. The EP-10 candidate has environment maps but no vehicle gameplay image.",
+    "media": [],
+    "rights": "Project source and third-party assets remain private. Screenshot rights and visible third-party asset permissions are not cleared for public use."
+  },
+  {
+    "id": "pavi-ems",
+    "name": "PAVI EMS",
+    "kind": "Experimental automotive embedded systems",
+    "status": "DOCUMENTATION ONLY · FIRMWARE BLOCKED",
+    "problem": "A multi-generation automotive telemetry archive contains different firmware eras, protocol maps, historical pass claims and incomplete provenance. Archive labels alone cannot establish active firmware, ECU compatibility, reproducible hardware behavior or safe vehicle operation.",
+    "solution": "EP-04 recovered source snapshots, compared protocol/version records, documented a source-level ESP32 bridge architecture, checked artifact integrity and separated historical evidence from tests actually reproduced.",
+    "contribution": "Elito Pavi led the evidence-led recovery and release-readiness documentation. The freeze does not establish sole authorship of every recovered code line or Fixed123 map expression.",
+    "technologies": "ESP32, UART2 at 115200 baud, 126-byte wrapper / 123-byte payload, P-Link FRAME2, Base64, sequence numbers, CRC32, optional HTTP telemetry dashboard, Python/C++ host tests.",
+    "results": "Historical F.08 reports record 10/10 Python fixtures, 12/12 C++ tests, 12/12 sanitizer checks and Wi-Fi-off/on firmware builds. These were not reproduced in EP-04.1/04.2. EP-04 reproduced source-copy hashes and archive integrity only.",
+    "evidence": "EP-04.3 case study, evidence status and architecture diagram. No firmware, host tests or hardware tests rerun for this portfolio.",
+    "limitations": "ECU-side device identity unverified; Fixed123 differs from recovered upstream maps; stock Speeduino compatibility unestablished. Physical UART/ECU/bench/engine/vehicle tests not performed. HTTP is plaintext; Wi-Fi disabled in example config. Firmware release blocked.",
+    "media": [],
+    "rights": "Documentation-only candidate. No firmware or third-party code included. Per-file provenance, Fixed123 map provenance and embedded dashboard rights unresolved. Do not redistribute firmware."
+  },
+  {
+    "id": "flora-forge",
+    "name": "FloraForge Definitive Blender Edition 0.2.1",
+    "kind": "Procedural vegetation · Blender",
+    "status": "PRIVATE CANDIDATE",
+    "problem": "Procedural vegetation authoring needs repeatable specimen generation and a browsable library of forms without representing generated meshes as scans or validated botanical reconstructions.",
+    "solution": "A Blender add-on front end for a deterministic procedural vegetation generator, paired with a separate GLB library of 110 generated LOD0 forms.",
+    "contribution": "EP-05.3 prepared and packaged the definitive candidate, selected gallery and validation/evidence documentation. Code ownership and contributor rights remain unresolved; avoid asserting sole authorship of underlying generator until confirmed.",
+    "technologies": "Blender 5.3.1, deterministic procedural generation, GLB, LOD0 mesh library. Blender 5.3.1 is the only tested version.",
+    "results": "110 LOD0 forms in the separate GLB library; candidate installation and sample generation validated in Blender 5.3.1. No game optimization or geometry performance claim.",
+    "evidence": "EP05_3_FINAL_STATUS.md, portfolio copy and visual qualification. Eight same-scale 720×720 Eevee renders exist; gallery here selects four.",
+    "limitations": "Quality varies; broadleaf crowns can appear open and nopal pads angular. No runtime LOD chain, impostors, colliders or wind system. No compatibility claim beyond Blender 5.3.1.",
+    "media": [],
+    "rights": "This page documents the EP-05.3 Blender candidate; its source/generated asset rights remain unresolved. The linked same-name browser edition is a separate public repository and is not evidence of Blender-package correspondence.",
+    "repository": {
+      "url": "https://github.com/Elitoow/floraforge",
+      "label": "Related public browser edition (separate from this Blender candidate)"
+    }
+  },
+  {
+    "id": "pavi-geo",
+    "name": "PAVI Geo",
+    "kind": "Geospatial processing · GIS / browser tools",
+    "status": "EXPERIMENTAL CANDIDATE",
+    "problem": "Terrain-data handoffs mix coordinate systems, quality masks, vertical references, provenance and consumer-engine assumptions. Those distinctions need traceable processing and explicit limits.",
+    "solution": "The portfolio combines GIS-03 sector/mosaic processing with GeoForge, a separate browser prototype for local elevation inspection and terrain export. They are separate application/data lines, not one integrated production pipeline.",
+    "contribution": "EP-07.1 organized, audited and documented candidate GIS-to-3D handoffs, scope-bound coverage and provenance; packaged the GeoForge browser prototype and an attributed small TOPODATA sample. Exact authorship of inherited tools/data should be attributed to their records.",
+    "technologies": "GIS VRTs, raster masks and overlap sampling, HAG, 1 km sectors, EPSG:31982 horizontal coordinates, GeoForge browser tooling, GLB/PNG/CSV/JSON exports.",
+    "results": "GIS-03 R6.3 reports 67,904,311 valid 1 m MDT pixels (67.904311 km²) over a specified candidate BR-282 buffer, 110 indexed 1 km sectors and 100% coverage of that tested geometry. R6.4 stages three representative sectors and lists 59 manifest entries; R6.4 did not rerun corridor coverage. GeoForge includes one 512×512, 30 m TOPODATA derivative.",
+    "evidence": "EP-07.1 recruiter case study, capability qualification and freeze. Historical reported results; no new run for EP-11.3.",
+    "limitations": "SIGSC rights, local engine-frame placement, vertical-datum compatibility and consuming-runtime integration remain unresolved. The INPE TOPODATA sample is separate and attributed under CC BY 4.0 with EGM96 vertical values unchanged.",
+    "media": [],
+    "rights": "The linked GeoForge repository is a separate browser prototype with synthetic examples only. SIGSC redistribution rights, local engine-frame placement, vertical-datum compatibility and consumer-runtime integration remain unresolved.",
+    "repository": {
+      "url": "https://github.com/Elitoow/geoforge",
+      "label": "GeoForge public prototype (synthetic examples only)"
+    }
+  },
+  {
+    "id": "archigen",
+    "name": "ArchiGen",
+    "kind": "Procedural architecture · browser toolkit",
+    "status": "EXPERIMENTAL · NOT IN BEYOND HORIZON",
+    "problem": "Procedural building tools need deterministic, inspectable geometry and bounded exports. Historical recovery also required separating procedural outputs from authored reference models and modular assemblies.",
+    "solution": "The public ArchiGen repository is an independent browser toolkit for deterministic building exteriors. It previews editable meter-based geometry in WebGL and exports GLB, project JSON and geometry reports. The EP-06 archival recovery is a separate evidence line; it is not the implementation source for this repository.",
+    "contribution": "Elito Pavi directed product requirements and engineering decisions and reviewed evidence. The public repository describes AI-assisted development under owner direction; this portfolio does not claim manual authorship of individual code lines. The EP-06.3 recovery was documented from source read-only; historical code, models and textures were not transferred.",
+    "technologies": "JavaScript, Three.js/WebGL, Vite, Node.js development tooling, GLB, JSON, geometry validation and the Khronos glTF Validator. Blender was used only for separate archival comparison renders.",
+    "results": "The public repository documents six presets and six generated GLB examples checked with the Khronos validator. Separate EP-06.3 records list three historical P0.7 outputs at 7,176, 4,486 and 4,548 triangles. The P0.8.2 91,968-triangle Golden Sample and P0.8.3 5,532-triangle modular output are distinct references, not outputs of this browser repository.",
+    "evidence": "Public repository README and provenance; private EP-11.2 handoff and EP-06.3 viability report. No EP-06.4 handoff was found in the reviewed local package.",
+    "limitations": "Experimental exterior shells only; no interiors, BIM/code compliance, structural analysis or certified dimensions. No Unity/Blender runtime compatibility or Beyond Horizon integration is claimed. Historical P0.8.3 sockets are partly inferred, and visual/artistic approval remains separate. No project imagery is cleared for this portfolio.",
+    "media": [],
+    "rights": "The linked repository's MIT terms apply to its own code and synthetic resources as documented there. Historical P0.8 materials, models and images remain private and are not redistributed.",
+    "repository": {
+      "url": "https://github.com/Elitoow/archigen",
+      "label": "Independent browser toolkit repository (not historical Blender assets)"
+    }
+  }
+]
+
