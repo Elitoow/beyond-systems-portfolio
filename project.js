@@ -10,6 +10,9 @@ function renderProject(project, element) {
   const repo = project.repository
     ? `<a class="text-link repo-detail-link" href="${escapeHTML(project.repository.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(project.repository.label)} ↗</a>`
     : '';
+  const caseStudy = project.caseStudyUrl
+    ? `<a class="text-link" href="${escapeHTML(project.caseStudyUrl)}" target="_blank" rel="noopener noreferrer">Read the project case study ↗</a>`
+    : '';
 
   document.title = `${project.name} — Elito Pavi`;
   element.innerHTML = `
@@ -28,6 +31,7 @@ function renderProject(project, element) {
     ${mediaSection}
     <section class="rights-note"><h2>Rights &amp; distribution</h2><p>${escapeHTML(project.rights)}</p></section>
     ${repo}
+    ${caseStudy}
     <a class="text-link" href="index.html#projects">← All projects</a>`;
 }
 

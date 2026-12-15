@@ -33,20 +33,21 @@
     "id": "flora-forge",
     "name": "FloraForge Definitive Blender Edition 0.2.1",
     "kind": "Procedural vegetation · Blender",
-    "status": "PRIVATE CANDIDATE",
-    "problem": "Procedural vegetation authoring needs repeatable specimen generation and a browsable library of forms without representing generated meshes as scans or validated botanical reconstructions.",
-    "solution": "A Blender add-on front end for a deterministic procedural vegetation generator, paired with a separate GLB library of 110 generated LOD0 forms.",
-    "contribution": "EP-05.3 prepared and packaged the definitive candidate, selected gallery and validation/evidence documentation. Code ownership and contributor rights remain unresolved; avoid asserting sole authorship of underlying generator until confirmed.",
-    "technologies": "Blender 5.3.1, deterministic procedural generation, GLB, LOD0 mesh library. Blender 5.3.1 is the only tested version.",
-    "results": "110 LOD0 forms in the separate GLB library; candidate installation and sample generation validated in Blender 5.3.1. No game optimization or geometry performance claim.",
-    "evidence": "EP05_3_FINAL_STATUS.md, portfolio copy and visual qualification. Eight same-scale 720×720 Eevee renders exist; gallery here selects four.",
-    "limitations": "Quality varies; broadleaf crowns can appear open and nopal pads angular. No runtime LOD chain, impostors, colliders or wind system. No compatibility claim beyond Blender 5.3.1.",
+    "status": "TEXT-ONLY CASE STUDY · RIGHTS REVIEW OPEN",
+    "problem": "Procedural vegetation work needs repeatable specimen generation and a reviewable library, while keeping visual interpretations distinct from botanical scans or validated reconstructions.",
+    "solution": "The EP-05.3 FloraForge Definitive Blender Edition records a deterministic procedural candidate and a separate library of 110 generated LOD0 forms. Its review archive contains 110 compact renders and ten regional sheets. This is separate from the public browser implementation.",
+    "contribution": "Elito Pavi defined the recovery and review scope, selected evidence for the EP-05.3 candidate and prepared its limitations for evaluation. Available records do not establish sole authorship or contributor rights for the Blender generator and assets. Development used AI assistance under owner direction.",
+    "technologies": "Blender 5.3.1, deterministic procedural generation, Blender add-on workflow, GLB review library. Blender 5.3.1 is the only version recorded as tested.",
+    "results": "EP-05.3 records 110 procedural LOD0 forms, 110 compact renders and ten regional review sheets. The candidate sample generation was recorded as validated in Blender 5.3.1. No game runtime or performance result is claimed.",
+    "evidence": "EP-05.3 final status, visual qualification and rights records; the package was reviewed for this text-only case study. Private galleries and generated models are withheld.",
+    "limitations": "Species forms are visual interpretations, not botanical scans. The candidate is not presented as runtime optimized and has no documented runtime LOD chain, impostors, colliders or wind system. Quality varies. Blender 5.3.1 is the only tested version. Rights for source and generated resources remain unresolved.",
     "media": [],
-    "rights": "This page documents the EP-05.3 Blender candidate; its source/generated asset rights remain unresolved. The linked same-name browser edition is a separate public repository and is not evidence of Blender-package correspondence.",
+    "rights": "The EP-05.3 package grants no license. Blender source and generated-resource rights remain unresolved, so no images, models or private source are included. The separate browser repository has its own license scope and does not establish rights in the Blender candidate.",
     "repository": {
       "url": "https://github.com/Elitoow/floraforge",
-      "label": "Related public browser edition (separate from this Blender candidate)"
-    }
+      "label": "Separate public browser implementation (not the Blender candidate)"
+    },
+    "caseStudyUrl": "https://elitoow.github.io/floraforge/"
   },
   {
     "id": "pavi-geo",
@@ -70,21 +71,21 @@
   {
     "id": "archigen",
     "name": "ArchiGen",
-    "kind": "Procedural architecture · browser toolkit",
-    "status": "EXPERIMENTAL · NOT IN BEYOND HORIZON",
-    "problem": "Procedural building tools need deterministic, inspectable geometry and bounded exports. Historical recovery also required separating procedural outputs from authored reference models and modular assemblies.",
-    "solution": "The public ArchiGen repository is an independent browser toolkit for deterministic building exteriors. It previews editable meter-based geometry in WebGL and exports GLB, project JSON and geometry reports. The EP-06 archival recovery is a separate evidence line; it is not the implementation source for this repository.",
-    "contribution": "Elito Pavi directed product requirements and engineering decisions and reviewed evidence. The public repository describes AI-assisted development under owner direction; this portfolio does not claim manual authorship of individual code lines. The EP-06.3 recovery was documented from source read-only; historical code, models and textures were not transferred.",
-    "technologies": "JavaScript, Three.js/WebGL, Vite, Node.js development tooling, GLB, JSON, geometry validation and the Khronos glTF Validator. Blender was used only for separate archival comparison renders.",
-    "results": "The public repository documents six presets and six generated GLB examples checked with the Khronos validator. Separate EP-06.3 records list three historical P0.7 outputs at 7,176, 4,486 and 4,548 triangles. The P0.8.2 91,968-triangle Golden Sample and P0.8.3 5,532-triangle modular output are distinct references, not outputs of this browser repository.",
-    "evidence": "Public repository README and provenance; private EP-11.2 handoff and EP-06.3 viability report. No EP-06.4 handoff was found in the reviewed local package.",
-    "limitations": "Experimental exterior shells only; no interiors, BIM/code compliance, structural analysis or certified dimensions. No Unity/Blender runtime compatibility or Beyond Horizon integration is claimed. Historical P0.8.3 sockets are partly inferred, and visual/artistic approval remains separate. No project imagery is cleared for this portfolio.",
+    "kind": "Procedural architecture · historical recovery study",
+    "status": "HISTORICAL EXPERIMENTS · TEXT-ONLY",
+    "problem": "Architecture work developed across procedural, detailed-reference and modular generations. Recovery required separating their geometry, roles and evidence rather than treating them as one interchangeable generator.",
+    "solution": "EP-06.3 documents three distinct lines: the P0.7 procedural baseline, the P0.8.2 Golden Sample art reference and the P0.8.3 modular assembly route. The public JavaScript/Three.js browser toolkit is an independent implementation, not the source or continuation of those historical Blender systems.",
+    "contribution": "Elito Pavi directed the recovery scope and art-reference decision, compared the recorded generations and prepared the viability record. Historical files were inspected read-only. The available evidence does not support claiming authorship of every historical code line or model. Development used AI assistance under owner direction.",
+    "technologies": "Historical evidence: Blender, procedural building generation, GLB exports, modular components and controlled visual comparison. Separate public browser toolkit: JavaScript, Three.js/WebGL, Vite and Node.js.",
+    "results": "EP-06.3 records P0.7 outputs at 7,176, 4,486 and 4,548 triangles; the P0.8.2 Golden Sample GLB at 91,968 triangles, 16 materials and 104,662,464 bytes; and a P0.8.3 modular LOD0 at 5,532 triangles, 40 meshes and 25 materials. A separate 1,840-triangle compact export was used in the controlled visual comparison. These are distinct artifacts, not outputs of the browser toolkit.",
+    "evidence": "EP-06.3 viability report and capture manifest; EP11_2 private evidence manifest. The controlled visual review used four 1280 × 720 Blender renders with a shared scene and camera. Its report chose P0.8.2 as art reference; this was not a performance benchmark.",
+    "limitations": "P0.7 and P0.8.3 use different geometry and component contracts; an adapter is needed for integration. Some P0.8.3 sockets were inferred from bounds. Historical source/model/media rights remain pending. No Unity, Beyond Horizon, BIM, structural or construction-ready validation is established.",
     "media": [],
-    "rights": "The linked repository's MIT terms apply to its own code and synthetic resources as documented there. Historical P0.8 materials, models and images remain private and are not redistributed.",
+    "rights": "Historical images, models, textures and source remain private because redistribution rights are not established. This case study is text-only. The separate browser toolkit retains its own documented license and does not confer rights over historical materials.",
     "repository": {
       "url": "https://github.com/Elitoow/archigen",
-      "label": "Independent browser toolkit repository (not historical Blender assets)"
-    }
+      "label": "Separate public browser toolkit (not historical Blender work)"
+    },
+    "caseStudyUrl": "https://elitoow.github.io/archigen/"
   }
 ]
-
