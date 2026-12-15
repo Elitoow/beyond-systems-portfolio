@@ -1,0 +1,55 @@
+/* Personal homepage: plain, work-focused styling. Other pages keep their case-study layout. */
+.personal-home{--home-bg:#f4f5f2;--home-paper:#fff;--home-ink:#202b30;--home-muted:#536166;--home-line:#cbd2d0;--home-accent:#a34f32;--home-soft:#e9eeeb;background:var(--home-bg);color:var(--home-ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.6}
+.personal-home a{color:inherit}
+.personal-home a:focus-visible{outline:3px solid var(--home-accent);outline-offset:4px}
+.personal-home .skip:focus{color:#fff;background:var(--home-ink)}
+.personal-home .topbar{min-height:64px;height:auto;padding:12px clamp(20px,5vw,72px);border-bottom:1px solid var(--home-line);background:var(--home-bg)}
+.personal-home .wordmark{font-family:inherit;font-size:1rem;font-weight:750;letter-spacing:-.04em;color:var(--home-accent)}
+.personal-home .wordmark span{display:none}
+.personal-home .topbar nav{gap:clamp(14px,2.5vw,32px)}
+.personal-home .topbar nav a,.personal-home .lab-mark{font-size:.8rem;letter-spacing:0;text-transform:none;color:var(--home-muted)}
+.personal-home .lab-mark{font-size:.72rem}
+.personal-home .hero,.personal-home .section{max-width:1120px;margin:0 auto}
+.personal-home .hero{padding:clamp(50px,8vw,100px) clamp(22px,5vw,64px) 56px;border-bottom:1px solid var(--home-line)}
+.personal-home .hero-kicker,.personal-home .eyebrow{font-size:.8rem;letter-spacing:.02em;font-weight:650;text-transform:none;color:var(--home-accent)}
+.personal-home .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(260px,.75fr);gap:clamp(32px,8vw,100px);align-items:start}
+.personal-home .hero h1{max-width:740px;margin:28px 0;font-size:clamp(2.65rem,6.7vw,5.4rem);line-height:1.02;letter-spacing:-.065em;font-family:inherit;font-weight:680}
+.personal-home .hero h1 em{color:var(--home-accent);font-family:inherit;font-style:normal;font-weight:680}
+.personal-home .hero-aside{border-top:1px solid var(--home-line);padding:18px 0 0;align-self:center}
+.personal-home .hero-aside .intro{margin:0 0 14px;font-size:1.08rem;line-height:1.55;color:var(--home-ink)}
+.personal-home .hero-aside .subtle{font-size:.88rem;color:var(--home-muted)}
+.personal-home .text-link{font-size:.91rem;text-decoration:underline;text-decoration-color:var(--home-accent);text-underline-offset:4px;color:var(--home-ink)}
+.personal-home .hero-foot{display:none}
+.personal-home .section{padding:clamp(50px,7vw,84px) clamp(22px,5vw,64px)}
+.personal-home .section-head{display:grid;grid-template-columns:minmax(180px,.65fr) minmax(240px,1fr) minmax(220px,.8fr);gap:24px;align-items:start;margin-bottom:34px}
+.personal-home .section-head .eyebrow{margin:7px 0 0}
+.personal-home .section-head h2,.personal-home .about h2,.personal-home .availability h2,.personal-home .contact h2{margin:0;font-family:inherit;font-size:clamp(1.8rem,3.2vw,2.75rem);line-height:1.12;letter-spacing:-.045em;font-weight:650;color:var(--home-ink)}
+.personal-home .section-head p{margin:3px 0 0;max-width:34rem;color:var(--home-muted);font-size:.96rem}
+.personal-home .project-list{border-top:1px solid var(--home-line)}
+.personal-home .project-row{grid-template-columns:minmax(180px,.7fr) minmax(250px,1.3fr);gap:22px;padding:22px 0;border-bottom:1px solid var(--home-line);background:none}
+.personal-home .project-kind{display:inline-block;margin-top:5px;font-size:.78rem;letter-spacing:0;text-transform:none;color:var(--home-muted)}
+.personal-home .project-row h3{font-family:inherit;font-size:1.22rem;line-height:1.25;letter-spacing:-.025em;font-weight:650}
+.personal-home .project-row h3 a{text-decoration:none}
+.personal-home .project-row h3 a:hover{color:var(--home-accent)}
+.personal-home .project-summary p{margin:0 0 8px;color:var(--home-ink);font-size:.92rem;line-height:1.55}
+.personal-home .project-summary small{font-size:.73rem;color:var(--home-muted)}
+.personal-home .repo-link{display:block;width:max-content;max-width:100%;font-size:.78rem;color:var(--home-accent)}
+.personal-home .cap-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 50px;border-top:1px solid var(--home-line)}
+.personal-home .cap-grid article{padding:20px 0 24px;border-bottom:1px solid var(--home-line);background:none;border-radius:0;box-shadow:none}
+.personal-home .cap-grid h3{font-family:inherit;margin:8px 0;font-size:1.12rem;letter-spacing:-.015em}
+.personal-home .cap-grid p,.personal-home .about p,.personal-home .availability p,.personal-home .contact p{max-width:680px;color:var(--home-muted);font-size:.95rem;line-height:1.65}
+.personal-home .about,.personal-home .availability,.personal-home .contact{display:grid;grid-template-columns:minmax(160px,.55fr) minmax(0,1.45fr);gap:28px;border-top:1px solid var(--home-line)}
+.personal-home .about .eyebrow,.personal-home .availability .eyebrow,.personal-home .contact .eyebrow{color:var(--home-accent)}
+.personal-home .about p:first-of-type,.personal-home .availability p:first-of-type{margin-top:16px}
+.personal-home .availability-tag,.personal-home .contact-index{display:none}
+.personal-home .contact-links{display:flex;flex-wrap:wrap;gap:20px;margin-top:24px}
+.personal-home .contact-links a{font-size:.88rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--home-accent);text-underline-offset:4px}
+.personal-home .contact h2{color:var(--home-bg)}
+.personal-home .contact p{color:#d0d5d1}
+.personal-home footer{max-width:1120px;margin:auto;padding:24px clamp(22px,5vw,64px);display:flex;align-items:center;gap:24px;border-top:1px solid var(--home-line);color:var(--home-muted);font-size:.78rem}
+.personal-home footer p{margin:0 auto 0 0}
+.personal-home footer>a:last-of-type{color:var(--home-accent)}
+.personal-home footer>span:last-child{font-size:.72rem}
+@media(max-width:760px){.personal-home .lab-mark{display:none}.personal-home .topbar{gap:16px}.personal-home .topbar nav{flex:1;justify-content:flex-end;overflow-x:auto}.personal-home .hero-grid{grid-template-columns:1fr;gap:18px}.personal-home .hero h1{margin:22px 0;font-size:clamp(2.7rem,11vw,4.1rem)}.personal-home .hero-aside{max-width:620px}.personal-home .section-head{grid-template-columns:1fr;gap:8px}.personal-home .section-head p{max-width:620px}.personal-home .project-row{grid-template-columns:minmax(0,1fr);gap:6px 14px}.personal-home .project-summary{grid-column:1}.personal-home .cap-grid{grid-template-columns:1fr}.personal-home .about,.personal-home .availability,.personal-home .contact{grid-template-columns:1fr;gap:12px}}
+@media(max-width:480px){.personal-home .topbar{align-items:center;padding-inline:18px}.personal-home .topbar nav{gap:15px;font-size:.76rem}.personal-home .topbar nav a{white-space:nowrap}.personal-home footer{align-items:flex-start;flex-wrap:wrap;gap:14px}.personal-home footer p{flex-basis:calc(100% - 60px)}}
+@media(prefers-reduced-motion:reduce){.personal-home{scroll-behavior:auto}.personal-home *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

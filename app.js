@@ -16,10 +16,8 @@ if (list) {
           ? `<a class="repo-link" href="${escapeHTML(project.repository.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(project.repository.label)} ↗</a>`
           : '';
         return `<article class="project-row" id="${escapeHTML(project.id)}">
-          <span class="project-num">${String(index + 1).padStart(2, '0')}</span>
-          <div><span class="project-kind">${escapeHTML(project.kind)}</span><h3><a href="project.html?id=${encodeURIComponent(project.id)}">${escapeHTML(project.name)} ↗</a></h3></div>
+          <div><h3><a href="project.html?id=${encodeURIComponent(project.id)}">${escapeHTML(project.name)} ↗</a></h3><span class="project-kind">${escapeHTML(project.kind)}</span></div>
           <div class="project-summary"><p>${escapeHTML(project.solution)}</p><small>${escapeHTML(project.status)}</small>${repository}</div>
-          <span class="project-status">${escapeHTML(project.status.split(' · ')[0])}</span>
         </article>`;
       }).join('');
     })
