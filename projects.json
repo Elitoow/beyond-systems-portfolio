@@ -196,7 +196,10 @@
     "results": "GIS-03 R6.3 reports 67.904311 km2 over a candidate BR-282 buffer (110 indexed 1 km sectors). GeoForge includes a 512x512 TOPODATA derivative.",
     "evidence": "EP-07.1 recruiter case study and capability qualification.",
     "limitations": "SIGSC redistribution rights and vertical-datum integration remain separate from the public synthetic GeoForge prototype.",
-    "media": [],
+    "media": [
+      { "src": "assets/proofs/geoforge-ui.png", "alt": "GeoForge offline 3D terrain lab interface" },
+      { "src": "assets/proofs/geoforge-topodata.png", "alt": "GeoForge TOPODATA derived relief sample" }
+    ],
     "rights": "GeoForge public repository contains synthetic examples and CC BY 4.0 attributed TOPODATA sample only.",
     "repository": {
       "url": "https://github.com/Elitoow/geoforge",
