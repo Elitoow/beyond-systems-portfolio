@@ -118,15 +118,13 @@ a {
   flex-shrink: 0;
 }
 
-.wordmark-mark {
-  display: grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 4px;
-  background: var(--ink);
-  color: var(--bg);
-  font-size: 13px;
+.wordmark-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border-strong);
+  display: block;
 }
 
 .nav-links {
