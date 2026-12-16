@@ -147,6 +147,42 @@ a {
   color: var(--ink);
 }
 
+.lang-toggle {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.lang-toggle:hover {
+  border-color: var(--accent);
+}
+
+.proof-gallery {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.proof-frame {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.proof-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

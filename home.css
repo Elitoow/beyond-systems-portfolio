@@ -326,6 +326,32 @@
   color: var(--accent);
 }
 
+.project-thumb {
+  margin-top: 12px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--bg);
+  max-width: 260px;
+}
+
+.project-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.22s ease;
+}
+
+.project-row:hover .project-thumb img {
+  transform: scale(1.025);
+}
+
+.ledger-expand {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+
 /* Method & Background Split */
 .method-grid {
   display: grid;

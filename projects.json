@@ -12,7 +12,9 @@
     "results": "111 core offline unit tests pass (4 Windows symlink tests skipped). Across 5 valid real-inference A/B pairs on GPT-6.3 Astra Medium, Codex Native won 4/5 due to always-on MCP/plugin overhead, while targeted local preprocessing (P09.1 AC) cut total tokens by 21.68% (183,982 to 144,101) and duration by 22.88% (71.6s to 55.2s) at identical 10/10 quality.",
     "evidence": "P09.1 qualification logs, ARENA-07 final report, and 111 passing core unit tests in the public repository.",
     "limitations": "Always-on MCP did not save tokens overall; P09.1 AC is a single positive pair without multi-replicate statistical power; public marketplace distribution remains gated by Codex CLI 0.177.4 pinning.",
-    "media": [],
+    "media": [
+      { "src": "assets/proofs/astra-lean-studio.png", "alt": "Astra Lean Studio qualification interface" }
+    ],
     "rights": "MIT License for original Astra Lean code; optional TypeScript (Apache-2.0) and .NET Roslyn parser notices documented in THIRD-PARTY-NOTICES.md.",
     "repository": {
       "url": "https://github.com/Elitoow/astra-lean",
@@ -21,7 +23,7 @@
   },
   {
     "id": "pavi-motion-engine",
-    "name": "PAVI Motion Engine",
+    "name": "Beyond Motion Engine",
     "category": "simulation",
     "kind": "Deterministic Motion & Audio Engine",
     "status": "FROZEN CANDIDATE · PORT-02 VISUAL + PAE PORT-03 AUDIO",
@@ -52,7 +54,9 @@
     "results": "Automated Node.js and Chromium/Playwright regression suites, semantic CSV round-trip tests, and bilingual English/Portuguese documentation.",
     "evidence": "Public repository test suites and GitHub Actions workflow.",
     "limitations": "Uses a bundled synthetic demonstration dataset; acts as an offline research/comparison workbench rather than a live ECU flashing or tuning tool.",
-    "media": [],
+    "media": [
+      { "src": "assets/proofs/ecu-atlas.png", "alt": "ECU Atlas offline data explorer interface" }
+    ],
     "rights": "Public open-source repository on GitHub.",
     "repository": {
       "url": "https://github.com/Elitoow/ecu-atlas",
@@ -72,7 +76,9 @@
     "results": "Deterministic browser-based virtual ECU simulation with live telemetry and fuel/ignition mapping.",
     "evidence": "Public repository source code and WebAssembly demo.",
     "limitations": "Educational and simulation workbench; not certified for physical vehicle control.",
-    "media": [],
+    "media": [
+      { "src": "assets/proofs/enginelogic-lab.png", "alt": "EngineLogic Lab WebAssembly ECU telemetry interface" }
+    ],
     "rights": "Public open-source repository on GitHub.",
     "repository": {
       "url": "https://github.com/Elitoow/enginelogic-lab",
@@ -92,7 +98,9 @@
     "results": "Full Node/Chromium and Python CLI test suites passing in CI on Windows and Linux.",
     "evidence": "Public repository CLI demo, security/format docs, and CI suite.",
     "limitations": "Bundled CLI demonstrations use fixed synthetic profiles and do not execute arbitrary commands from imported reports.",
-    "media": [],
+    "media": [
+      { "src": "assets/proofs/replaylab.png", "alt": "ReplayLab regression comparison interface" }
+    ],
     "rights": "MIT License for original ReplayLab code; Playwright dev dependency under Apache-2.0.",
     "repository": {
       "url": "https://github.com/Elitoow/replaylab",
@@ -165,7 +173,9 @@
     "results": "110 procedural LOD0 forms, 110 compact renders, and ten regional review sheets recorded in EP-05.3.",
     "evidence": "EP-05.3 final status and visual qualification records.",
     "limitations": "Species forms are visual interpretations, not botanical scans; no runtime LOD chain or wind system documented.",
-    "media": [],
+    "media": [
+      { "src": "assets/proofs/floraforge.png", "alt": "FloraForge procedural vegetation case study" }
+    ],
     "rights": "Public browser repository is separate from the private Blender candidate.",
     "repository": {
       "url": "https://github.com/Elitoow/floraforge",
@@ -206,7 +216,9 @@
     "results": "Controlled visual comparison across 1280x720 renders and documented triangle/material budgets across all three historical lines.",
     "evidence": "EP-06.3 viability report and capture manifest.",
     "limitations": "P0.7 and P0.8.3 use different geometry contracts; no BIM or structural validation is claimed.",
-    "media": [],
+    "media": [
+      { "src": "assets/proofs/archigen.png", "alt": "ArchiGen procedural architecture study" }
+    ],
     "rights": "Public browser toolkit has its own open-source license scope.",
     "repository": {
       "url": "https://github.com/Elitoow/archigen",

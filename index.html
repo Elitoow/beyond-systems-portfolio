@@ -46,11 +46,12 @@
         <span>Elito Pavi</span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#projects">Projects</a>
-        <a href="#method">Method</a>
-        <a href="https://elitoow.github.io/beyond-systems-applied-ai/">Applied AI</a>
-        <a href="resume.html">CVs</a>
-        <a href="#contact">Contact</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#method" data-i18n="nav_method">Method</a>
+        <a href="https://elitoow.github.io/beyond-systems-applied-ai/" data-i18n="nav_ai">Applied AI</a>
+        <a href="resume.html" data-i18n="nav_cvs">CVs</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">PT-BR</button>
       </nav>
     </div>
   </header>
@@ -59,13 +60,13 @@
     <section class="hero" id="top">
       <div class="container hero-layout">
         <div class="hero-copy" data-enter>
-          <h1>Automotive diagnostics applied to AI evaluation and technical QA.</h1>
-          <p class="hero-lead">I design A/B evaluation harnesses, schema validation suites, and deterministic test pipelines across Python, JavaScript, and C/C++.</p>
-          <p class="hero-note">Independent portfolio work under Beyond Systems. Software implementation is predominantly AI-assisted; I own problem framing, acceptance rubrics, verification checks, and negative-result reporting.</p>
+          <h1 data-i18n="hero_title">Automotive diagnostics applied to AI evaluation and technical QA.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">I design A/B evaluation harnesses, schema validation suites, and deterministic test pipelines across Python, JavaScript, and C/C++.</p>
+          <p class="hero-note" data-i18n="hero_note">Independent portfolio work under Beyond Systems. Software implementation is predominantly AI-assisted; I own problem framing, acceptance rubrics, verification checks, and negative-result reporting.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Explore 11 projects</a>
-            <a class="btn" href="https://elitoow.github.io/beyond-systems-applied-ai/">Applied AI Studies</a>
-            <a class="btn" href="resume.html">Download CV</a>
+            <a class="btn btn-primary" href="#projects" data-i18n="hero_btn_projects">Explore projects</a>
+            <a class="btn" href="https://elitoow.github.io/beyond-systems-applied-ai/" data-i18n="hero_btn_ai">Applied AI Studies</a>
+            <a class="btn" href="resume.html" data-i18n="hero_btn_cv">Download CV</a>
           </div>
         </div>
 
@@ -75,7 +76,7 @@
             <div class="bench-tabs" role="tablist" aria-label="Evidence samples">
               <button class="bench-tab" role="tab" aria-selected="true" data-bench="astra">Astra Lean</button>
               <button class="bench-tab" role="tab" aria-selected="false" data-bench="ecu">ECU Atlas</button>
-              <button class="bench-tab" role="tab" aria-selected="false" data-bench="pme">PME PORT-02</button>
+              <button class="bench-tab" role="tab" aria-selected="false" data-bench="pme">Beyond Motion</button>
             </div>
           </div>
           <div class="bench-body" id="bench-panel" role="tabpanel" aria-live="polite"></div>
@@ -87,44 +88,45 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Selected engineering &amp; evaluation work</h2>
-            <p>Each record separates verified execution, quality scores, and unresolved limitations.</p>
+            <h2 data-i18n="proj_title">Selected engineering &amp; evaluation work</h2>
+            <p data-i18n="proj_sub">Each record separates verified execution, quality scores, and unresolved limitations.</p>
           </div>
           <div class="filter-bar" role="group" aria-label="Filter projects by domain">
-            <button class="filter-btn" aria-pressed="true" data-filter="all">All (11)</button>
-            <button class="filter-btn" aria-pressed="false" data-filter="ai-evals">AI Evals &amp; QA</button>
-            <button class="filter-btn" aria-pressed="false" data-filter="automotive">Automotive &amp; Embedded</button>
-            <button class="filter-btn" aria-pressed="false" data-filter="simulation">Simulation &amp; Motion</button>
+            <button class="filter-btn" aria-pressed="true" data-filter="all" data-i18n="f_all">Featured (6)</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="ai-evals" data-i18n="f_ai">AI Evals &amp; QA</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="automotive" data-i18n="f_auto">Automotive &amp; Embedded</button>
+            <button class="filter-btn" aria-pressed="false" data-filter="simulation" data-i18n="f_sim">Simulation &amp; Motion</button>
           </div>
         </div>
 
         <div id="project-list" class="project-ledger" aria-live="polite"></div>
+        <div id="project-expand" class="ledger-expand"></div>
       </div>
     </section>
 
     <section class="section" id="method">
       <div class="container method-grid">
         <div class="method-copy">
-          <h2>From vehicle fault-tracing to LLM &amp; software QA.</h2>
-          <p>Years of hands-on engine diagnostics, scan-tool telemetry, and programmable ECU tuning shaped how I test software: observe symptoms, isolate variables, run repeatable checks, and refuse unverified claims.</p>
-          <p>Beyond Systems is my independent portfolio identity based in Chapecó, Brazil, not a registered company or corporate employment history.</p>
+          <h2 data-i18n="method_title">From vehicle fault-tracing to LLM &amp; software QA.</h2>
+          <p data-i18n="method_p1">Years of hands-on engine diagnostics, scan-tool telemetry, and programmable ECU tuning shaped how I test software: observe symptoms, isolate variables, run repeatable checks, and refuse unverified claims.</p>
+          <p data-i18n="method_p2">Beyond Systems is my independent portfolio identity based in Chapecó, Brazil, not a registered company or corporate employment history.</p>
           <div class="hero-actions" style="margin-top: 22px;">
-            <a class="btn" href="resume.html">View CV &amp; PDFs</a>
+            <a class="btn" href="resume.html" data-i18n="method_btn">View CV &amp; PDFs</a>
           </div>
         </div>
 
         <div class="method-steps">
           <div class="method-step">
-            <strong>1. Define acceptance &amp; schema contracts</strong>
-            <p>Separate absent, undocumented, and unknown states explicitly; reject malformed or duplicate inputs before downstream execution.</p>
+            <strong data-i18n="step1_t">1. Define acceptance &amp; schema contracts</strong>
+            <p data-i18n="step1_p">Separate absent, undocumented, and unknown states explicitly; reject malformed or duplicate inputs before downstream execution.</p>
           </div>
           <div class="method-step">
-            <strong>2. Run isolated A/B &amp; regression checks</strong>
-            <p>Compare baseline vs. treatment under fixed model/seed pins, distinguishing execution failures from functional or semantic regressions.</p>
+            <strong data-i18n="step2_t">2. Run isolated A/B &amp; regression checks</strong>
+            <p data-i18n="step2_p">Compare baseline vs. treatment under fixed model/seed pins, distinguishing execution failures from functional or semantic regressions.</p>
           </div>
           <div class="method-step">
-            <strong>3. Preserve negative results &amp; limits</strong>
-            <p>Record when an optimization loses (4/5 Codex Native wins over Astra Lean MCP) or when a checkpoint must not be promoted (Ester G14 R4).</p>
+            <strong data-i18n="step3_t">3. Preserve negative results &amp; limits</strong>
+            <p data-i18n="step3_p">Record when an optimization loses (4/5 Codex Native wins over Astra Lean MCP) or when a checkpoint must not be promoted (Ester G14 R4).</p>
           </div>
         </div>
       </div>
@@ -134,9 +136,9 @@
       <div class="container">
         <div class="contact-panel">
           <div>
-            <h2>Open to remote AI Evaluation, Technical QA, and Domain Specialist roles.</h2>
-            <p>Available for remote work in Brazil and internationally, as well as on-site roles in Santa Catarina. No foreign work authorization is claimed.</p>
-            <p>Technical documentation available in English and Portuguese (PT-BR).</p>
+            <h2 data-i18n="contact_title">Open to remote AI Evaluation, Technical QA, and Domain Specialist roles.</h2>
+            <p data-i18n="contact_p1">Available for remote work in Brazil and internationally, as well as on-site roles in Santa Catarina. No foreign work authorization is claimed.</p>
+            <p data-i18n="contact_p2">Technical documentation available in English and Portuguese (PT-BR).</p>
           </div>
           <div class="contact-actions">
             <a class="btn btn-primary" href="mailto:elitopavi91@gmail.com">elitopavi91@gmail.com</a>

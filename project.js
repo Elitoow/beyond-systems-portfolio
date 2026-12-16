@@ -9,6 +9,10 @@ function escapeHTML(value) {
 }
 
 function renderProject(project, element) {
+  const media = Array.isArray(project.media) ? project.media : [];
+  const mediaSection = media.length
+    ? `<div class="proof-gallery">${media.map(item => `<div class="proof-frame"><img src="${escapeHTML(item.src)}" alt="${escapeHTML(item.alt || project.name)}" loading="lazy"></div>`).join('')}</div>`
+    : '';
   const repo = project.repository
     ? `<a class="btn btn-primary" href="${escapeHTML(project.repository.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(project.repository.label)}</a>`
     : '';
@@ -23,6 +27,7 @@ function renderProject(project, element) {
       <h1>${escapeHTML(project.name)}</h1>
       <p class="detail-lead">${escapeHTML(project.solution)}</p>
     </div>
+    ${mediaSection}
     <div class="detail-grid">
       <section class="detail-panel"><h2>Problem</h2><p>${escapeHTML(project.problem)}</p></section>
       <section class="detail-panel"><h2>Role &amp; Contribution</h2><p>${escapeHTML(project.contribution)}</p></section>
