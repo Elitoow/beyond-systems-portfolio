@@ -1,29 +1,29 @@
-# Beyond Systems — Professional Portfolio
+# Beyond Systems — Elito Pavi Portfolio
 
-Elito Pavi's entry-level professional portfolio for Applied AI, Agent Evaluation, Technical QA, Game Technology and Technical Support. Based in Chapecó, Brazil; open to remote roles in Brazil and internationally, plus on-site opportunities. The showcased technology work is independent portfolio activity, not corporate employment. Software implementation is predominantly AI-assisted; project direction, test decisions and evidence review are described transparently.
+Independent portfolio of **Elito Pavi (`Elitoow`)**, Automotive Systems Specialist & Independent AI Evaluation / Technical QA Engineer based in Chapecó, Brazil.
 
-- Professional portfolio: https://elitoow.github.io/beyond-systems-portfolio/
-- Applied AI & Agent Evaluation portfolio: https://elitoow.github.io/beyond-systems-applied-ai/
-- GitHub: https://github.com/Elitoow
-- LinkedIn: https://www.linkedin.com/in/elitopavi
+![Beyond Systems Portfolio Workbench](assets/portfolio-preview.png)
 
-## Local preview
+- **Live portfolio:** [https://elitoow.github.io/beyond-systems-portfolio/](https://elitoow.github.io/beyond-systems-portfolio/)
+- **Applied AI & Agent Evaluation:** [https://elitoow.github.io/beyond-systems-applied-ai/](https://elitoow.github.io/beyond-systems-applied-ai/)
+- **GitHub:** [https://github.com/Elitoow](https://github.com/Elitoow)
+- **LinkedIn:** [https://www.linkedin.com/in/elitopavi](https://www.linkedin.com/in/elitopavi)
 
-Run `python -m http.server 4173` from the site root, then open `http://127.0.0.1:4173/`. Project detail pages load `projects.json`, so use a local static server rather than opening files directly.
+## What Is Included
 
-## Hosting
+- **Interactive Evidence Inspector (`index.html`, `app.js`):** Live tabs comparing recorded results across `Astra Lean` (`v0.9.0-alpha.1`), `ECU Atlas`, and `Beyond Motion Engine`.
+- **11 Documented Projects (`projects.json`, `project.html`):** Domain filtering (`AI Evals & QA`, `Automotive & Embedded`, `Simulation & Motion`), visual proofs in `assets/proofs/`, and bilingual `EN | PT-BR` interface.
+- **4 Sanitized CVs (`resume.html`, `assets/cv/`):** English and Portuguese PDFs for AI Evaluation / Technical QA and Automotive Diagnostics.
 
-GitHub Pages serves the root of the `main` branch over HTTPS. No build command or paid service is used. The same static output can be deployed to Cloudflare Pages with an empty build command and the repository root as output. No custom domain is configured.
+## Local Preview
 
-## Public content and rights
+```powershell
+python -m http.server 4173
+# Open http://127.0.0.1:4173/
+```
 
-- Four sanitized PDF CVs are public; the original Word documents are not distributed.
-- Telephone number is omitted from the public site and CVs.
-- Selected FloraForge procedural renders are owner-authorized; two ArchiGen P0.7 captures use credited CC0 surface maps. Other project images and third-party assets remain omitted pending item-level clearance.
-- Private reports, source projects, firmware and rights-pending materials are not included.
-- Beyond Systems is an independent technology identity, not a formally constituted company.
-- Independent case studies and project testing are not presented as contracted QA or corporate technology employment.
+## Public Content & Boundaries
 
-## Positioning scope
-
-Entry-level opportunities in Applied AI, agent evaluation, technical QA, game testing and technical support. English is basic and in development. Python is basic; software implementation is predominantly AI-assisted. No foreign work authorization is claimed.
+- Beyond Systems is an independent portfolio identity, not a registered company or corporate employment history.
+- Software implementation is predominantly AI-assisted; problem framing, acceptance rubrics, verification checks, and negative-result reporting are owned and documented transparently.
+- Sanitized PDFs omit phone numbers and private records. No foreign work authorization is claimed.

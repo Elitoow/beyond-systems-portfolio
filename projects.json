@@ -13,13 +13,18 @@
     "evidence": "P09.1 qualification logs, ARENA-07 final report, and 111 passing core unit tests in the public repository.",
     "limitations": "Always-on MCP did not save tokens overall; P09.1 AC is a single positive pair without multi-replicate statistical power; public marketplace distribution remains gated by Codex CLI 0.177.4 pinning.",
     "media": [
-      { "src": "assets/proofs/astra-lean-studio.png", "alt": "Astra Lean Studio qualification interface" }
+      {
+        "src": "assets/proofs/astra-lean-studio.png",
+        "alt": "Astra Lean Studio qualification interface"
+      }
     ],
     "rights": "MIT License for original Astra Lean code; optional TypeScript (Apache-2.0) and .NET Roslyn parser notices documented in THIRD-PARTY-NOTICES.md.",
     "repository": {
       "url": "https://github.com/Elitoow/astra-lean",
       "label": "GitHub Repository"
-    }
+    },
+    "solution_pt": "Construí uma CLI local de coleta de evidências, servidor SQLite de telemetria incremental (Studio + Band) e um Arena Runner A/B verificado por hash.",
+    "results_pt": "111 testes unitários aprovados (4 de symlink ignorados). Em 5 pares reais no GPT-6.3 Astra, Codex Native venceu 4/5 por overhead de MCP, enquanto pré-processamento local (P09.1 AC) reduziu 21,68% dos tokens e 22,88% do tempo com qualidade 10/10."
   },
   {
     "id": "pavi-motion-engine",
@@ -34,12 +39,19 @@
     "results": "108/108 PORT-02 files verified by SHA-256; 15/16 PAE audio test groups pass (1 packaging skip); real rendered MP4 evidence (C-approved.mp4, meeting.mp4) and small-AI declarative JSON examples validated.",
     "evidence": "PORT02_SHA256SUMS.txt, FREEZE_MANIFEST.json, PAE test suite logs, and rendered MP4 artifacts in the public repository.",
     "limitations": "PORT-02 (visual) and PAE PORT-03 (audio) are published side-by-side; unified Beta PORT-03 audiovisual integration was not completed. Open audio items (onset-anomaly, luma-level-match, true-peak) remain documented.",
-    "media": [],
+    "media": [
+      {
+        "src": "assets/proofs/beyond-motion-engine.gif",
+        "alt": "Beyond Motion Engine stick-battle SFX preview"
+      }
+    ],
     "rights": "MIT License for original PME code; SoundBank audio assets audited as CC0 1.0 Universal / Public Domain in LICENSES.md.",
     "repository": {
       "url": "https://github.com/Elitoow/beyond-motion-engine",
       "label": "GitHub Repository"
-    }
+    },
+    "solution_pt": "Separei a autoria declarativa em JSON (compatível com LLMs pequenos/gratuitos) da renderização visual determinística em Python/Chromium (PORT-02) e síntese de áudio em JS (PAE PORT-03) com paridade SHA-256.",
+    "results_pt": "108/108 arquivos PORT-02 verificados por SHA-256; 15/16 grupos de áudio PAE aprovados (SoundBank CC0-1.0); batalha stick com SFX gerada por GPT-6.2 Sol (11m10s), Gemini 4 Hydrogen (19m32s) e DeepSeek 4.1 Flash (103m44s)."
   },
   {
     "id": "ecu-atlas",
@@ -55,13 +67,18 @@
     "evidence": "Public repository test suites and GitHub Actions workflow.",
     "limitations": "Uses a bundled synthetic demonstration dataset; acts as an offline research/comparison workbench rather than a live ECU flashing or tuning tool.",
     "media": [
-      { "src": "assets/proofs/ecu-atlas.png", "alt": "ECU Atlas offline data explorer interface" }
+      {
+        "src": "assets/proofs/ecu-atlas.png",
+        "alt": "ECU Atlas offline data explorer interface"
+      }
     ],
     "rights": "Public open-source repository on GitHub.",
     "repository": {
       "url": "https://github.com/Elitoow/ecu-atlas",
       "label": "GitHub Repository"
-    }
+    },
+    "solution_pt": "Explorador e comparador offline de dados de ECU com validação estrita de schema, rejeição de duplicatas, preservação de campos desconhecidos e separação entre Ausente, Não Documentado e Desconhecido.",
+    "results_pt": "Suítes automatizadas em Node.js e Chromium/Playwright, testes semânticos round-trip de CSV, proteção contra injeção de fórmulas e documentação bilíngue."
   },
   {
     "id": "enginelogic-lab",
@@ -77,13 +94,18 @@
     "evidence": "Public repository source code and WebAssembly demo.",
     "limitations": "Educational and simulation workbench; not certified for physical vehicle control.",
     "media": [
-      { "src": "assets/proofs/enginelogic-lab.png", "alt": "EngineLogic Lab WebAssembly ECU telemetry interface" }
+      {
+        "src": "assets/proofs/enginelogic-lab.png",
+        "alt": "EngineLogic Lab WebAssembly ECU telemetry interface"
+      }
     ],
     "rights": "Public open-source repository on GitHub.",
     "repository": {
       "url": "https://github.com/Elitoow/enginelogic-lab",
       "label": "GitHub Repository"
-    }
+    },
+    "solution_pt": "Núcleo virtual de ECU em C99 com wrapper C++17 compilado para WebAssembly, permitindo telemetria interativa e inspeção de mapas de combustível/ignição no navegador.",
+    "results_pt": "Simulação determinística de ECU virtual no navegador com telemetria ao vivo e validação de paridade numérica."
   },
   {
     "id": "replaylab",
@@ -99,13 +121,18 @@
     "evidence": "Public repository CLI demo, security/format docs, and CI suite.",
     "limitations": "Bundled CLI demonstrations use fixed synthetic profiles and do not execute arbitrary commands from imported reports.",
     "media": [
-      { "src": "assets/proofs/replaylab.png", "alt": "ReplayLab regression comparison interface" }
+      {
+        "src": "assets/proofs/replaylab.png",
+        "alt": "ReplayLab regression comparison interface"
+      }
     ],
     "rights": "MIT License for original ReplayLab code; Playwright dev dependency under Apache-2.0.",
     "repository": {
       "url": "https://github.com/Elitoow/replaylab",
       "label": "GitHub Repository"
-    }
+    },
+    "solution_pt": "CLI em Python stdlib integrada a um playground web que importa relatórios JSON P05.1/P05.2, rejeita chaves duplicadas, separa regressões de variações de tempo (>200 ms) e neutraliza fórmulas em CSV.",
+    "results_pt": "Suítes completas de CLI Python e Chromium/Playwright passando em CI no Windows e Linux."
   },
   {
     "id": "ester",
@@ -126,7 +153,9 @@
       "url": "https://github.com/Elitoow/ester",
       "label": "GitHub Repository"
     },
-    "caseStudyUrl": "https://elitoow.github.io/beyond-systems-applied-ai/"
+    "caseStudyUrl": "https://elitoow.github.io/beyond-systems-applied-ai/",
+    "solution_pt": "Arquitetura experimental em Python explorando identidade persistente, memória e avaliação de regressão estrutural e semântica (G14 R4).",
+    "results_pt": "Registro de avaliação G14 R4 com 32 amostras documentando ganhos de encerramento junto a regressões semânticas não resolvidas (checkpoint não promovido)."
   },
   {
     "id": "beyond-horizon",
@@ -142,7 +171,9 @@
     "evidence": "ROAD_STATUS.md and EP-10 technical case study; not rerun for EP-11.1.",
     "limitations": "No finished 40 km2 open world is verified. HighwayPilot is a test road, not full Santa Aurora integration.",
     "media": [],
-    "rights": "Project source and third-party assets remain private."
+    "rights": "Project source and third-party assets remain private.",
+    "solution_pt": "Projeto Unity CarGame e mundo fictício Santa Aurora, com simulação veicular customizada e pista de testes HighwayPilot de 6,2 km gerada com RoadGraph.",
+    "results_pt": "Relatório histórico HighwayPilot: rota de 6,2 km amostrada com 130 mil raios; 9 execuções em piloto automático sem capotamentos."
   },
   {
     "id": "pavi-ems",
@@ -158,7 +189,9 @@
     "evidence": "EP-04.3 case study and architecture documentation.",
     "limitations": "ECU-side device identity unverified; physical UART/ECU/vehicle tests not performed; firmware release blocked.",
     "media": [],
-    "rights": "Documentation-only candidate. No firmware or third-party code included."
+    "rights": "Documentation-only candidate. No firmware or third-party code included.",
+    "solution_pt": "Recuperação de snapshots de código-fonte, comparação de mapas de protocolo, documentação de ponte ESP32 e separação entre evidência histórica e testes reproduzidos.",
+    "results_pt": "EP-04 reproduziu hashes e integridade do arquivo; relatórios históricos F.08 registraram 10/10 fixtures Python e 12/12 testes C++ (não reexecutados em EP-04)."
   },
   {
     "id": "flora-forge",
@@ -174,14 +207,19 @@
     "evidence": "EP-05.3 final status and visual qualification records.",
     "limitations": "Species forms are visual interpretations, not botanical scans; no runtime LOD chain or wind system documented.",
     "media": [
-      { "src": "assets/proofs/floraforge.png", "alt": "FloraForge procedural vegetation case study" }
+      {
+        "src": "assets/proofs/floraforge.png",
+        "alt": "FloraForge procedural vegetation case study"
+      }
     ],
     "rights": "Public browser repository is separate from the private Blender candidate.",
     "repository": {
       "url": "https://github.com/Elitoow/floraforge",
       "label": "Public Browser Repository"
     },
-    "caseStudyUrl": "https://elitoow.github.io/floraforge/"
+    "caseStudyUrl": "https://elitoow.github.io/floraforge/",
+    "solution_pt": "Candidato determinístico em Blender (110 formas LOD0) documentado separadamente do toolkit público procedural de vegetação em navegador.",
+    "results_pt": "110 formas LOD0 procedurais, 110 renders compactos e dez pranchas regionais registrados em EP-05.3."
   },
   {
     "id": "pavi-geo",
@@ -197,14 +235,22 @@
     "evidence": "EP-07.1 recruiter case study and capability qualification.",
     "limitations": "SIGSC redistribution rights and vertical-datum integration remain separate from the public synthetic GeoForge prototype.",
     "media": [
-      { "src": "assets/proofs/geoforge-ui.png", "alt": "GeoForge offline 3D terrain lab interface" },
-      { "src": "assets/proofs/geoforge-topodata.png", "alt": "GeoForge TOPODATA derived relief sample" }
+      {
+        "src": "assets/proofs/geoforge-ui.png",
+        "alt": "GeoForge offline 3D terrain lab interface"
+      },
+      {
+        "src": "assets/proofs/geoforge-topodata.png",
+        "alt": "GeoForge TOPODATA derived relief sample"
+      }
     ],
     "rights": "GeoForge public repository contains synthetic examples and CC BY 4.0 attributed TOPODATA sample only.",
     "repository": {
       "url": "https://github.com/Elitoow/geoforge",
       "label": "GeoForge Public Prototype"
-    }
+    },
+    "solution_pt": "Combina processamento documentado GIS-03 por setores/mosaicos com o GeoForge, protótipo web separado para inspeção de elevação e exportação GLB/PNG/CSV/JSON.",
+    "results_pt": "GIS-03 R6.3 reporta 67,90 km² válidos sobre trecho candidato BR-282 (110 setores de 1 km). GeoForge inclui amostra TOPODATA 512x512."
   },
   {
     "id": "archigen",
@@ -220,13 +266,18 @@
     "evidence": "EP-06.3 viability report and capture manifest.",
     "limitations": "P0.7 and P0.8.3 use different geometry contracts; no BIM or structural validation is claimed.",
     "media": [
-      { "src": "assets/proofs/archigen.png", "alt": "ArchiGen procedural architecture study" }
+      {
+        "src": "assets/proofs/archigen.png",
+        "alt": "ArchiGen procedural architecture study"
+      }
     ],
     "rights": "Public browser toolkit has its own open-source license scope.",
     "repository": {
       "url": "https://github.com/Elitoow/archigen",
       "label": "Public Browser Toolkit"
     },
-    "caseStudyUrl": "https://elitoow.github.io/archigen/"
+    "caseStudyUrl": "https://elitoow.github.io/archigen/",
+    "solution_pt": "EP-06.3 documenta três linhas históricas em Blender (P0.7, P0.8.2 Golden Sample e P0.8.3 modular), separadas do editor web público em Three.js/WebGL.",
+    "results_pt": "Comparação visual controlada em renders 1280x720 e orçamentos de triângulos/materiais documentados nas três linhas históricas."
   }
 ]

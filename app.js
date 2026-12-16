@@ -197,6 +197,9 @@ function renderProjects() {
       ? `<a class="project-thumb" href="project.html?id=${encodeURIComponent(project.id)}"><img src="${escapeHTML(project.media[0].src)}" alt="${escapeHTML(project.media[0].alt || project.name)}" loading="lazy"></a>`
       : '';
 
+    const solText = currentLang === 'pt' && project.solution_pt ? project.solution_pt : project.solution;
+    const resText = currentLang === 'pt' && project.results_pt ? project.results_pt : project.results;
+
     return `
       <article class="project-row${featured}" id="${escapeHTML(project.id)}">
         <div>
@@ -206,8 +209,8 @@ function renderProjects() {
           ${thumb}
         </div>
         <div class="project-summary">
-          <p>${escapeHTML(project.solution)}</p>
-          <p class="project-limits"><strong>${escapeHTML(dict.verified_label)}</strong> ${escapeHTML(project.results)}</p>
+          <p>${escapeHTML(solText)}</p>
+          <p class="project-limits"><strong>${escapeHTML(dict.verified_label)}</strong> ${escapeHTML(resText)}</p>
         </div>
         <div class="project-links">
           <a href="project.html?id=${encodeURIComponent(project.id)}">${escapeHTML(dict.full_details)}</a>
