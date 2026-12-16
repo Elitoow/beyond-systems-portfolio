@@ -19,7 +19,7 @@ GitHub Pages serves the root of the `main` branch over HTTPS. No build command o
 
 - Four sanitized PDF CVs are public; the original Word documents are not distributed.
 - Telephone number is omitted from the public site and CVs.
-- Project screenshots and third-party assets remain omitted pending item-level rights clearance.
+- Selected FloraForge procedural renders are owner-authorized; two ArchiGen P0.7 captures use credited CC0 surface maps. Other project images and third-party assets remain omitted pending item-level clearance.
 - Private reports, source projects, firmware and rights-pending materials are not included.
 - Beyond Systems is an independent technology identity, not a formally constituted company.
 - Independent case studies and project testing are not presented as contracted QA or corporate technology employment.
