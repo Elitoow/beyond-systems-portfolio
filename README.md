@@ -27,3 +27,8 @@ python -m http.server 4173
 - Beyond Systems is an independent portfolio identity, not a registered company or corporate employment history.
 - Software implementation is predominantly AI-assisted; problem framing, acceptance rubrics, verification checks, and negative-result reporting are owned and documented transparently.
 - Sanitized PDFs omit phone numbers and private records. No foreign work authorization is claimed.
+
+## Project History
+
+- **Public release:** repository created 2026-12-14.
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.
